@@ -1,0 +1,40 @@
+<div class="am-card">
+  <div class="am-card-header">
+    <h2 class="am-card-title">Lista de veículos</h2>
+  </div>
+
+  <div class="am-card-content">
+    <p *ngIf="loadError" class="am-error">
+      {{ loadError }}
+    </p>
+
+    <p *ngIf="!loadError && vehicles.length === 0" class="am-empty">
+      Nenhum veículo cadastrado ainda.
+    </p>
+
+    <div class="am-list">
+      <div 
+        class="am-list-item" 
+        *ngFor="let v of vehicles; let isLast = last"
+      >
+        <div class="am-list-item-content">
+          <div class="am-list-title">
+            {{ v.modelo }} - {{ v.marca }} ({{ v.ano }})
+          </div>
+          <div class="am-list-line">
+            Placa: {{ v.placa }}
+          </div>
+        </div>
+
+        <button 
+          class="am-button am-button-danger"
+          (click)="delete(v.id)"
+        >
+          Excluir
+        </button>
+
+        <div *ngIf="!isLast" class="am-divider"></div>
+      </div>
+    </div>
+  </div>
+</div>

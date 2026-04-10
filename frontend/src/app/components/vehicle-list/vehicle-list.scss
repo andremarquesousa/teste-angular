@@ -1,0 +1,51 @@
+.am-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.am-list-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 0;
+  position: relative;
+}
+
+.am-list-item-content {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.am-list-title {
+  font-size: 15px;
+  font-weight: 600;
+  color: #333;
+}
+
+.am-list-line {
+  font-size: 13px;
+  color: #666;
+}
+
+.am-divider {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  border-bottom: 1px solid #eee;
+}
+
+.am-empty {
+  font-size: 14px;
+  color: #777;
+}
+
+.am-button-danger {
+  background-color: #d32f2f;
+  color: #fff;
+
+  &:hover {
+    background-color: #b71c1c;
+  }
+}

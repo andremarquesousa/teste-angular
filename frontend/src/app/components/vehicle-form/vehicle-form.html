@@ -1,0 +1,51 @@
+<div class="am-card">
+  <div class="am-card-header">
+    <h2 class="am-card-title">Novo veículo</h2>
+  </div>
+
+  <div class="am-card-content">
+    <div class="am-form-group">
+      <label class="am-label">Modelo</label>
+      <input class="am-input" [(ngModel)]="vehicle.modelo" />
+    </div>
+
+    <div class="am-form-group">
+      <label class="am-label">Marca</label>
+      <input class="am-input" [(ngModel)]="vehicle.marca" />
+    </div>
+
+    <div class="am-form-group">
+      <label class="am-label">Placa</label>
+      <input class="am-input" [(ngModel)]="vehicle.placa" />
+    </div>
+
+    <div class="am-form-group">
+      <label class="am-label">Chassi</label>
+      <input class="am-input" [(ngModel)]="vehicle.chassi" />
+    </div>
+
+    <div class="am-form-group">
+      <label class="am-label">Renavam</label>
+      <input class="am-input" [(ngModel)]="vehicle.renavam" />
+    </div>
+
+    <div class="am-form-group">
+      <label class="am-label">Ano</label>
+      <input class="am-input" type="number" [(ngModel)]="vehicle.ano" />
+    </div>
+  </div>
+
+  <div class="am-card-actions">
+    <button class="am-button am-button-primary" (click)="save()">
+      Salvar
+    </button>
+  </div>
+
+  <div *ngIf="successMessage" class="am-success">
+    {{ successMessage }}
+  </div>
+
+  <div *ngIf="errorMessage" class="am-error">
+    {{ errorMessage }}
+  </div>
+</div>
